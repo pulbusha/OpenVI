@@ -7,4 +7,7 @@ OpenVI is the successor to OpenIV, created by other developers. OpenVI will help
 If you have any ideas for improving the program or if you have found a bug, you can send it to pulbusha@gmail.com
 
 ## Screenshots
-![Screenshots](parameters.png)
+![Screenshots](screen1.png)
+![Screenshots](screen2.png)
+![Screenshots](screen3.png)
+![Screenshots](screen4.png)
